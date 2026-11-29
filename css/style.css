@@ -167,7 +167,34 @@ nav a {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+	  --bg: #fff;
+	  --surface: #fff;
+	  --text: #000;
+	  --muted: #000;
+	  --border: #000;
+	  --accent: #1d4ed8; /*pripadne #93c5fd pro dark mode s vyssim kontrastem*/
+  }
+  
+  body, .card, .site-header, footer, nav, a, th, td, .skip-link {
+	  background-image: none;
+  }
+  
+  a {
+	text-decoration: underline;
+	text-underline-offset: 0.15rem;
+  }
+  
+  .card, th, td {
+	  border-width: 2px;
+	  border-color: var(--border);
+  }
+  
+  :focus-visible {
+	  border-width: 4px;
+	  border-color: var(--border);
+  }
+  
 }
 
 @media (prefers-reduced-motion: reduce) {
