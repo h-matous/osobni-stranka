@@ -12,9 +12,9 @@
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Nízký kontrast výchozí akcentní barvy (`#f0f` na bílém pozadí) | WAVE (Contrast Errors) | `a1b2c3d` | 1.4.3 |
-| Obecný text odkazů „Odkaz na projekt“ bez kontextu názvu | Ruční kontrola / WAVE | `e4f5a6b` | 2.4.4 |
-| Nefunkční odsazení skip-linku (překrytí obsahu) | Test klávesnicí | `c7d8e9f` | 2.4.1 |
+| Nízký kontrast výchozí akcentní barvy (`#f0f` na bílém pozadí) | WAVE (Contrast Errors) | `b059952` | 1.4.3 |
+| Obecný text odkazů „Odkaz na projekt“ bez kontextu názvu | Ruční kontrola / WAVE | `47671cf a f4524e7` | 2.4.4 |
+| Nevyhovující odsazení skip-linku (překrytí obsahu) | Test klávesnicí | `b059952` | 2.4.1 |
 
 ## Test media rules
 
