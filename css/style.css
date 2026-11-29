@@ -244,5 +244,28 @@ nav a {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+	.card, th, td {
+		background-color: Canvas;
+		color: CanvasText;
+		border: 2px solid ButtonBorder;
+		box-shadow: none;
+	}
+	
+	.skip-link, button, [role="button"] {
+		background-color: Canvas;
+		color: CanvasText;
+		border: 2px solid ButtonBorder;
+		box-shadow: none;
+	}
+	
+	a {
+		color: LinkText;
+		box-shadow: none;
+	}
+	
+	:focus-visible {
+		outline: 3px solid Highlight;
+		outline-offset: 3px;
+		box-shadow: none;
+	}
 }
