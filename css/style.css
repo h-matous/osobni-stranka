@@ -27,7 +27,6 @@ body {
   font-size: 1rem;
   line-height: 1.5;
   overflow-x: clip;
-  background: var(--bg);
   overflow-wrap: break-word;
 }
 
@@ -97,12 +96,12 @@ nav a {
   /*top: -1000px;
   left: 1rem;
   z-index: 1000;*/
-  top: 0;
-  left: 0;
+  top: 1rem;
+  left: 1rem;
   padding: 0.5rem 1rem;
   background: var(--surface);
   color: var(--accent);
-  transform: translateY(-100%);
+  transform: translateY(-200%);
 }
 
 .skip-link:focus {
@@ -117,7 +116,7 @@ nav a {
   --text: #111827;
   --muted: #4b5563;
   --border: #d1d5db;
-  --accent: #f0f;
+  --accent: #6366f1;
 }
 
 .card {
@@ -194,7 +193,7 @@ nav a {
 	  --text: #000;
 	  --muted: #000;
 	  --border: #000;
-	  --accent: #1d4ed8; /*pripadne #93c5fd pro dark mode s vyssim kontrastem*/
+	  --accent: #1d4ed8;
   }
   
   body, .card, .site-header, footer, nav, a, th, td, .skip-link {
